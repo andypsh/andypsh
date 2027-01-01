@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=240&section=header&text=AI%20ENGINEER%20Park&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Scientist%20%C2%B7%20AI%20Engineer%20%C2%B7%20%EB%B0%95%EC%84%B1%ED%98%81&descAlignY=58&descSize=18" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=240&section=header&text=AX%20SOLUTION%20Park&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AX%20Solution%20%C2%B7%20AX%20Consultant%20%C2%B7%20%EB%B0%95%EC%84%B1%ED%98%81&descAlignY=58&descSize=18" alt="header" />
 
 <a href="https://github.com/andypsh">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+ParkSH+%E2%80%94+Data+Scientist+%40+CJ%EC%A0%9C%EC%9D%BC%EC%A0%9C%EB%8B%B9;%EA%B3%A0%EB%A0%A4%EB%8C%80+%EC%9C%B5%ED%95%A9%EB%8D%B0%EC%9D%B4%ED%84%B0%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99%EC%9B%90+%EC%84%9D%EC%82%AC+%EA%B3%BC%EC%A0%95;Turning+raw+data+into+real+decisions.;SQL+%E2%80%A2+Python+%E2%80%A2+ML+%E2%80%A2+AWS+%E2%80%A2+Streamlit" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+ParkSH+%E2%80%94+AX+Solution+%C2%B7+AX+Consultant;AI+drafts+the+plan%2C+people+decide.;One+set+of+numbers%2C+from+plan+to+P%26L.;%EA%B3%A0%EB%A0%A4%EB%8C%80+%EC%9C%B5%ED%95%A9%EB%8D%B0%EC%9D%B4%ED%84%B0%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99%EC%9B%90+%EC%84%9D%EC%82%AC+%EA%B3%BC%EC%A0%95;Databricks+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+Vue+%E2%80%A2+AWS" alt="typing" />
 </a>
 
 <br/>
@@ -32,14 +32,14 @@
 
 ```yaml
 name:    박성혁 (ParkSH)
-role:    Data Scientist · AI Engineer · AWS Manager @ CJ제일제당
+role:    AX Solution · AX Consultant @ CJ제일제당
 edu:     고려대학교 융합데이터과학대학원 (석사 과정, 2026.03 ~)
-focus:   수요예측 · 가격분석 · 대시보드 · 크롤링/자동화 · LLM
+focus:   AI 경영계획 · 손익(P&L) 플랫폼 · 실적 데이터 표준화 · LLM
 motto:   "측정할 수 없으면 개선할 수 없다."
 ```
 
 - 🔭 데이터로 **문제를 정의**하고, **숫자로 답**합니다.
-- 🛠 CJ제일제당에서 **DT/AI 솔루션**과 **AWS 운영**을 담당하고 있습니다.
+- 🛠 CJ제일제당에서 현업의 문제를 **AI·데이터 서비스**로 만들고, 기획부터 개발·운영까지 맡고 있습니다.
 - 🎾 사이드 프로젝트로 **사내 테니스 동호회용 Streamlit 앱**을 만들어 50인이 사용 중이에요.
 - 📚 [Tistory 블로그](https://knowallworld.tistory.com/)에서 학습 기록을 남깁니다.
 
@@ -57,7 +57,7 @@ motto:   "측정할 수 없으면 개선할 수 없다."
   </thead>
   <tbody>
     <tr><td><b>2026.03 ~ 현재</b></td><td><b>고려대학교</b></td><td>융합데이터과학대학원 석사 과정</td></tr>
-    <tr><td><b>2023.07 ~ 현재</b></td><td><b>CJ제일제당</b></td><td>Data Scientist · AI Engineer · AWS Manage</td></tr>
+    <tr><td><b>2023.07 ~ 현재</b></td><td><b>CJ제일제당</b></td><td>AX Solution · AX Consultant</td></tr>
     <tr><td>2022.09 ~ 2023.02</td><td>외교부</td><td>데이터 분석 업무</td></tr>
     <tr><td>2022.06 ~ 2022.08</td><td>행정안전부</td><td>빅데이터 분석 인재 양성 교육 수료</td></tr>
     <tr><td>2021.09 ~ 2021.12</td><td>고려아연</td><td>IT인프라팀 인턴</td></tr>
@@ -65,6 +65,18 @@ motto:   "측정할 수 없으면 개선할 수 없다."
     <tr><td>2015.03 ~ 2023.07</td><td>동국대학교</td><td>정보통신공학과 졸업</td></tr>
   </tbody>
 </table>
+
+---
+
+## 🎯 What I Focus On
+
+> **AI로 계획을 세우고 → 실적을 자동으로 집계하고 → 같은 기준으로 넓힌다**
+
+| | 프로젝트 | 하는 일 | 기술 |
+|:---:|:---|:---|:---|
+| **1** | **AI 경영계획 시산안** | AI가 제품·채널·월 단위 계획 초안을 만들고, 사람은 검토와 예외 판단에 집중하는 모델과 프로세스 설계 | `Chronos` `TimesFM` `LightGBM` `Databricks` |
+| **2** | **손익(P&L) 플랫폼** | 엑셀로 반복하던 월 손익·차이분석을 하나의 기준으로 표준화한 사내 서비스. 데이터 마트부터 배포·운영까지 | `Spark SQL` `FastAPI` `Vue 3` `AWS ECS` |
+| **3** | **실적 데이터 표준화** | 계획·실적·원인 분석을 AI가 바로 쓸 수 있도록 데이터의 기준과 연결 구조 정비 *(진행 중)* | `Databricks` `Delta Lake` `Python` |
 
 ---
 
@@ -76,17 +88,12 @@ motto:   "측정할 수 없으면 개선할 수 없다."
 
 ### 🏢 CJ제일제당
 
-**📦 DT SOLUTION**
-- 네이버 쇼핑몰 판매자별 판매가 분석
-- 쿠팡 DPS 대응 분석
-- 정부지원사업 크롤링 & 알림 서비스
-- 사업장 P&L 대시보드
-
-**🤖 AI SOLUTION**
-- **PROMOTION TOOL** — 자재별 프로모션 수요 예측 모델
-
-**📈 DT ANALYTICS**
-- CIS 클레임 분석
+**📦 그 밖의 업무 서비스**
+- 프로모션 수요 예측과 행사 손익 시뮬레이션
+- 공장별 손익 집계와 자연어 손익 챗봇
+- AI 에이전트용 데이터 도구 서버 (MCP)
+- 고객 의견(VOC) 요약 리포트
+- 정부지원사업 공고 수집과 알림
 
 </td>
 <td valign="top" width="50%">
@@ -168,9 +175,15 @@ motto:   "측정할 수 없으면 개선할 수 없다."
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" />
 
+#### Data Platform & Backend
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+
 #### Visualization & Apps
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
 <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
 
