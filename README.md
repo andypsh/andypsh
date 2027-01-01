@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=240&section=header&text=AX%20SOLUTION%20Park&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AX%20Solution%20%C2%B7%20AX%20Consultant%20%C2%B7%20%EB%B0%95%EC%84%B1%ED%98%81&descAlignY=58&descSize=18" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=240&section=header&text=AX%20CONSULTING%20Park&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AX%20Consulting%20%C2%B7%20%EB%B0%95%EC%84%B1%ED%98%81&descAlignY=58&descSize=18" alt="header" />
 
 <a href="https://github.com/andypsh">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+ParkSH+%E2%80%94+AX+Solution+%C2%B7+AX+Consultant;AI+drafts+the+plan%2C+people+decide.;One+set+of+numbers%2C+from+plan+to+P%26L.;%EA%B3%A0%EB%A0%A4%EB%8C%80+%EC%9C%B5%ED%95%A9%EB%8D%B0%EC%9D%B4%ED%84%B0%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99%EC%9B%90+%EC%84%9D%EC%82%AC+%EA%B3%BC%EC%A0%95;Databricks+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+Vue+%E2%80%A2+AWS" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+ParkSH+%E2%80%94+AX+Consulting;AI+drafts+the+plan%2C+people+decide.;One+set+of+numbers%2C+from+plan+to+P%26L.;%EA%B3%A0%EB%A0%A4%EB%8C%80+%EC%9C%B5%ED%95%A9%EB%8D%B0%EC%9D%B4%ED%84%B0%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99%EC%9B%90+%EC%84%9D%EC%82%AC+%EA%B3%BC%EC%A0%95;Databricks+%E2%80%A2+Python+%E2%80%A2+FastAPI+%E2%80%A2+Vue+%E2%80%A2+AWS" alt="typing" />
 </a>
 
 <br/>
@@ -32,7 +32,7 @@
 
 ```yaml
 name:    박성혁 (ParkSH)
-role:    AX Solution · AX Consultant @ CJ제일제당
+role:    AX Consulting @ CJ제일제당
 edu:     고려대학교 융합데이터과학대학원 (석사 과정, 2026.03 ~)
 focus:   AI 경영계획 · 손익(P&L) 플랫폼 · 실적 데이터 표준화 · LLM
 motto:   "측정할 수 없으면 개선할 수 없다."
@@ -57,10 +57,10 @@ motto:   "측정할 수 없으면 개선할 수 없다."
   </thead>
   <tbody>
     <tr><td><b>2026.03 ~ 현재</b></td><td><b>고려대학교</b></td><td>융합데이터과학대학원 석사 과정</td></tr>
-    <tr><td><b>2023.07 ~ 현재</b></td><td><b>CJ제일제당</b></td><td>AX Solution · AX Consultant</td></tr>
+    <tr><td><b>2023.07 ~ 현재</b></td><td><b>CJ제일제당</b></td><td>AX Consulting</td></tr>
     <tr><td>2022.09 ~ 2023.02</td><td>외교부</td><td>데이터 분석 업무</td></tr>
     <tr><td>2022.06 ~ 2022.08</td><td>행정안전부</td><td>빅데이터 분석 인재 양성 교육 수료</td></tr>
-    <tr><td>2021.09 ~ 2021.12</td><td>고려아연</td><td>IT인프라팀 인턴</td></tr>
+    <tr><td>2021.09 ~ 2021.12</td><td>서린정보기술 (고려아연 IT 계열사)</td><td>IT인프라팀 인턴</td></tr>
     <tr><td>2016.10 ~ 2018.10</td><td>대한민국 공군</td><td>전산장비병 복무</td></tr>
     <tr><td>2015.03 ~ 2023.07</td><td>동국대학교</td><td>정보통신공학과 졸업</td></tr>
   </tbody>
